@@ -1,15 +1,16 @@
+
 {
-  "name": "blor-system",
-  "version": "1.0.0",
-  "description": "Blor System Discord Bot",
-  "main": "index.js",
+  "name": "mine-discord-bot",
+  "version": "2.0.0",
+  "description": "mine system for aRcheFfreemic",
+  "main": "main.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node main.js"
   },
   "engines": {
     "node": ">=20"
   },
   "dependencies": {
-    "discord.js": "^14.24.2"
+    "discord.js": "^14.22.1"
   }
 }
